@@ -27,3 +27,4 @@ This technological and narrative model is highly flexible, adaptive, and complet
 E-mail vaf0119@proton.me  
 X Twitter https://x.com/Vik_Fedotov)  
 Bluesky https://bsky.app/profile/victorfedotov.bsky.social  
+did:plc:td5v3xeohfertymgwpgyganw
